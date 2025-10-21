@@ -382,10 +382,10 @@ Before Running:
     3. Ensure AWS credentials are configured: aws configure
 
 Documentation:
+    - README.md               - Project overview
     - QUICK_START.md          - 15-minute setup guide
     - DEPLOYMENT_GUIDE.md     - Comprehensive deployment instructions
     - SECURITY_CHECKLIST.md   - PCI DSS compliance checklist
-    - PROJECT_SUMMARY.md      - Project overview
 
 EOF
 }

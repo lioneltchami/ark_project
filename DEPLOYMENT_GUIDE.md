@@ -649,7 +649,6 @@ terragrunt run-all destroy
 For issues or questions:
 - Internal: #infrastructure-support Slack channel
 - Email: infrastructure@apoti.com
-- On-call: See PENETRATION_TESTING_PLAN.md Appendix A
 
 ---
 

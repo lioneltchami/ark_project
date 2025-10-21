@@ -192,7 +192,6 @@ This checklist ensures compliance with PCI DSS v4.0 requirements for database se
 
 - [ ] **11.1.1** - Quarterly external vulnerability scans
   - **ACTION REQUIRED**: Schedule with approved scanning vendor (ASV)
-  - See: PENETRATION_TESTING_PLAN.md
 
 - [ ] **11.1.2** - Internal vulnerability scans
   - **ACTION REQUIRED**: Implement quarterly internal scans
@@ -201,7 +200,7 @@ This checklist ensures compliance with PCI DSS v4.0 requirements for database se
 ### 11.2 Penetration Testing
 
 - [ ] **11.2.1** - Annual penetration testing
-  - **ACTION REQUIRED**: See PENETRATION_TESTING_PLAN.md
+  - **ACTION REQUIRED**: Schedule annual security testing
   - Must include database layer testing
 
 - [ ] **11.2.2** - Segmentation testing

@@ -152,8 +152,8 @@ To reduce costs:
 1. **Create Application Users** (see DEPLOYMENT_GUIDE.md)
 2. **Configure Monitoring Alerts** (add SNS topic)
 3. **Enable Secrets Rotation** (deploy Lambda function)
-4. **Run Security Scan** (see PENETRATION_TESTING_PLAN.md)
-5. **Enable AWS Config Rules**
+4. **Enable AWS Config Rules**
+5. **Review Security Checklist** (see SECURITY_CHECKLIST.md)
 
 ## Troubleshooting
 
@@ -170,7 +170,6 @@ To reduce costs:
 **Need help?**
 - Full guide: DEPLOYMENT_GUIDE.md
 - Security: SECURITY_CHECKLIST.md
-- Testing: PENETRATION_TESTING_PLAN.md
 
 ## Clean Up (if needed)
 

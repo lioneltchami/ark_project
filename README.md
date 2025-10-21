@@ -41,17 +41,13 @@ This repo contains the database security infrastructure for Apoti Marketplace. I
 ```
 apoti-marketplace-security/
 ├── README.md                          # This file
+├── QUICK_START.md                     # Fast deployment guide
+├── DEPLOYMENT_GUIDE.md                # Complete deployment and troubleshooting
 ├── SECURITY_CHECKLIST.md             # PCI DSS compliance checklist
-├── PENETRATION_TESTING_PLAN.md       # Security testing guidelines
+├── deploy.sh                          # Automated deployment script
 ├── terragrunt.hcl                    # Root Terragrunt configuration
 ├── _envcommon/                       # Shared environment configurations
-│   ├── kms.hcl
-│   ├── vpc.hcl
-│   ├── security-groups.hcl
-│   ├── iam.hcl
-│   ├── secrets-manager.hcl
-│   ├── rds-parameter-group.hcl
-│   └── rds.hcl
+│   └── kms.hcl
 ├── modules/                          # Terraform modules
 │   ├── kms/
 │   ├── vpc/
